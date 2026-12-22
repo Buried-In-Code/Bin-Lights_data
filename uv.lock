@@ -50,7 +50,7 @@ dev = [
 tests = [
     { name = "pytest", specifier = ">=9.2.0" },
     { name = "pytest-cov", specifier = ">=7.1.0" },
-    { name = "tox", specifier = ">=4.70.0" },
+    { name = "tox", specifier = ">=4.71.0" },
     { name = "tox-uv", specifier = ">=1.40.0" },
 ]
 
